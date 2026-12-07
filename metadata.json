@@ -1,0 +1,7 @@
+{
+  "name": "CyberShield Sentinel",
+  "description": "A hybrid AI security framework for IoT environments using Isolation Forest (L1) and Random Forest (L2) for intelligent threat detection, classification, and mitigation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
